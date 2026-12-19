@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>中国料理 花梨</title>
+        <meta name="description" content="中百舌鳥で長く親しまれている老舗「中国料理 花梨」公式サイト。ボリューム満点の本格中華をお手頃価格で楽しむことができます。中百舌鳥駅から徒歩約10分。">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" href="img/icon.ico">
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header id="header" class="wrapper">
+        <div class="inner">
+                <h1><a href="index.html"><img id="logo" src="img/main-logo.png"></a></h1>
+
+                <nav class="global-nav">
+                    <ul>
+                        <li><a href="#news">お知らせ</a></li>
+                        <li><a href="#about">当店について</a></li>
+                        <li><a href="#menu">お品書き</a></li>
+                        <li><a href="#store">店舗情報</a></li>
+                    </ul>
+                </nav>
+
+            <nav id="hamburger-nav">
+                <div class="hamburger-menu">
+                    <div class="hamburger-icon" onclick="toggleMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="menu-links">
+                        <ul>
+                            <li><a href="#news" onclick="toggleMenu()">お知らせ</a></li>
+                            <li><a href="#about" onclick="toggleMenu()">当店について</a></li>
+                            <li><a href="#menu" onclick="toggleMenu()">お品書き</a></li>
+                            <li><a href="#store" onclick="toggleMenu()">店舗情報</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        </header>
+
+        <main>
+            <section id="mainvisual" class="caption">
+                <div class="mainvisual-inner">
+                    <div class="mainvisual-copy wrapper">
+                        <span>本格中華で、</span>
+                        <span>お腹一杯に。</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="news" class="wrapper caption">
+                <h2>お知らせ</h2>
+                <ul>
+                    <li>
+                        <time class="time">2027.05.01</time>
+                        ランチタイム限定「日替わりメニュー」の提供を始めました。
+                    </li>
+                    <li>
+                        <time class="time">2027.04.25</time>
+                        ★5月のお休みのご案内　5/20（月曜日）と毎週日曜日　です。GW期間中も通常通り営業いたします。
+                    </li>
+                    <li>
+                        <time class="time">2027.04.01</time>
+                        当店ホームページを開設しました。
+                    </li>
+                </ul>
+            </section>
+
+            <section id="about">
+                <div class="about-text">
+                    <h1>当店について</h1>
+                    <h2>中百舌鳥で、<br>本格中華をお気軽に。</h2>
+                    <p>「中国料理花梨」は、<br>中百舌鳥で長く親しまれている<br>老舗の中華料理店です。</p>
+                    <p>香港で修行を積んだ店主による、<br>本場の味を大切にしながら日本人の味覚にも合う<br>本格中華をお手頃価格でご提供。</p>
+                    <p>「お腹一杯、美味しいものを食べてもらいたい」<br>そんな店主の想いから、<br>料理はどれもボリューム満点。</p>
+                    <p>ご家族やご友人とのお食事は勿論、<br>お仕事帰りのご夕食にも。</p>
+                    <p>皆さまのご来店を心よりお待ちしております。</p>
+                </div>
+            </section>
+
+            <section id="menu" class="wrapper caption">
+                <div class="menu-top">
+                    <div class="menu-explain">
+                        <h1>お品書き</h1>
+                        <p>定番の炒飯や餃子から、彩り豊かな一品料理まで。</p>
+                        <p>素材の旨みを活かした料理を手作り出来立てにこだわり、注文を受けてから1人前ずつお客様の目の前で調理しております。</p>
+                        <p>メインメニューの他に、旬の食材を使用したランチタイム限定「日替わりメニュー」もご用意しております。</p>
+                    </div>
+                    <div class="menu-illust">
+                        <img src="img/illust.png" alt="イラスト">
+                    </div>
+                </div>
+
+                <div class="menu-text">
+                    <div class="menu-bar">
+                        <input type="checkbox" id="zensai" class="accordion">
+                        <label for="zensai">前菜<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">蒸し鶏葱醤油</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">蒸し鶏胡麻ソース</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">よだれ鶏</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">ピータンと豆腐のサラダ</span>
+                                <span class="money">900円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="soup" class="accordion">
+                        <label for="soup">スープ<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">玉子スープ</span>
+                                <span class="money">780円</span>
+                            </li>
+                            <li>
+                                <span class="food">コーンスープ</span>
+                                <span class="money">780円</span>
+                            </li>
+                            <li>
+                                <span class="food">トマトスープ</span>
+                                <span class="money">840円</span>
+                            </li>
+                            <li>
+                                <span class="food">フカヒレスープ</span>
+                                <span class="money">1,400円</span>
+                            </li>
+                            <li>
+                                <span class="food">カニ肉入りフカヒレスープ</span>
+                                <span class="money">1,600円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="men-ryori" class="accordion">
+                        <label for="men-ryori">麺料理<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">海鮮あんかけ焼きソバ(広東麺)</span>
+                                <span class="money">950円</span>
+                            </li>
+                            <li>
+                                <span class="food">五目焼きソバ</span>
+                                <span class="money">850円</span>
+                            </li>
+                            <li>
+                                <span class="food">五目揚げソバ</span>
+                                <span class="money">850円</span>
+                            </li>
+                            <li> 
+                                <span class="food">五目汁ソバ</span>
+                                <span class="money">850円</span>
+                            </li>
+                            <li>
+                                <span class="food">チャンポン</span>
+                                <span class="money">850円</span>
+                            </li>
+                            <li>
+                                <span class="food">ラーメン</span>
+                                <span class="money">750円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="meshi-ryori" class="accordion">
+                        <label for="meshi-ryori">飯料理<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">炒飯</span>
+                                <span class="money">750円</span>
+                            </li>
+                            <li>
+                                <span class="food">カニとトビコの炒飯</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">天津飯</span>
+                                <span class="money">870円</span>
+                            </li>
+                            <li> 
+                                <span class="food">中華丼</span>
+                                <span class="money">870円</span>
+                            </li>
+                            <li>
+                                <span class="food">麻婆丼</span>
+                                <span class="money">850円</span>
+                            </li>
+                            <li>
+                                <span class="food">ライス 大／中／小</span>
+                                <span class="money">300円／200円／150円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="kaisen-ryori" class="accordion">
+                        <label for="kaisen-ryori">海鮮料理<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">海老のチリソース</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">小海老のマヨネーズ炒め</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">イカと野菜の塩昧炒め</span>
+                                <span class="money">1,200円</span>
+                            </li>
+                            <li> 
+                                <span class="food">カニと玉子の炒めオイスターソースあんかけ</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">五目海鮮おこげ</span>
+                                <span class="money">1,200円</span>
+                            </li>
+                            <li>
+                                <span class="food">八宝菜</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="niku-ryori" class="accordion">
+                        <label for="niku-ryori">肉料理<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">麻婆豆腐</span>
+                                <span class="money">920円</span>
+                            </li>
+                            <li>
+                                <span class="food">四川麻婆豆腐</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                            <li>
+                                <span class="food">犬鳴豚のしゃぶしゃぶせ四川伝統の甘辛ソースかけ</span>
+                                <span class="money">1,200円</span>
+                            </li>
+                            <li> 
+                                <span class="food">犬鳴豚のトントロ黒酢風味</span>
+                                <span class="money">1,100円</span>
+                            </li>
+                            <li>
+                                <span class="food">牛肉とピーマンの細切り炒め</span>
+                                <span class="money">1,200円</span>
+                            </li>
+                            <li>
+                                <span class="food">ジャガイモと豚肉の黒胡椒炒め</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                            <li> 
+                                <span class="food">茄子と豚肉のピリ辛黒酢煮込み</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                            <li>
+                                <span class="food">ニラ・モヤシ・豚肉のリンゴ酢炒め</span>
+                                <span class="money">920円</span>
+                            </li>
+                            <li>
+                                <span class="food">酢豚</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="agemono" class="accordion">
+                        <label for="agemono">揚げ物<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">鶏の唐揚げ</span>
+                                <span class="money">960円</span>
+                            </li>
+                            <li>
+                                <span class="food">鶏の唐揚げ香味ソース</span>
+                                <span class="money">1,080円</span>
+                            </li>
+                            <li>
+                                <span class="food">イカ団子</span>
+                                <span class="money">980円</span>
+                            </li>
+                            <li>
+                                <span class="food">小海老の天プラ</span>
+                                <span class="money">980円</span>
+                            </li>
+                            <li>
+                                <span class="food">海老春巻</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="tenshin" class="accordion">
+                        <label for="tenshin">点心<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">焼餃子</span>
+                                <span class="money">350円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="dessert" class="accordion">
+                        <label for="dessert">デザート<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">杏仁豆腐</span>
+                                <span class="money">450円</span>
+                            </li>
+                            <li>
+                                <span class="food">マンゴープリン</span>
+                                <span class="money">450円</span>
+                            </li>
+                            <li>
+                                <span class="food">ゴマ団子</span>
+                                <span class="money">350円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="drink" class="accordion">
+                        <label for="drink">ドリンク<span class="accordion-icon"></span></label>
+                        <h3 class="drink-class">紹興酒</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">古越龍山 金龍　600㎖</span>
+                                <span class="money">グラス 600円／ボトル 3,000円</span>
+                            </li>
+                            <li>
+                                <span class="food">紹興貴酒 陳年八年　640㎖</span>
+                                <span class="money">グラス 800円／ボトル 4,000円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">ビール</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">生ビール(中)</span>
+                                <span class="money">600円</span>
+                            </li>
+                            <li>
+                                <span class="food">生ビール(小)</span>
+                                <span class="money">450円</span>
+                            </li>
+                            <li>
+                                <span class="food">瓶ビール(中)</span>
+                                <span class="money">700円</span>
+                            </li>
+                            <li>
+                                <span class="food">青島ビール</span>
+                                <span class="money">600円</span>
+                            </li>
+                            <li>
+                                <span class="food">オールフリー(ノンアルコール)</span>
+                                <span class="money">500円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">チューハイ</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">レモン・ライム・ゆず</span>
+                                <span class="money">各  500円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">ハイボール</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">ハイボール</span>
+                                <span class="money">500円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">梅酒</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">サントリー梅酒</span>
+                                <span class="money">【ロック・水割り・ソーダ割り】500円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">日本酒</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">日本酒(一合)</span>
+                                <span class="money">600円</span>
+                            </li>
+                            <li>
+                                <span class="food">山田錦(300㎖)</span>
+                                <span class="money">900円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">焼酎</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">麦 焼酎</span>
+                                <span class="money">【ロック・水割り・ソーダ割り】600円</span>
+                            </li>
+                            <li>
+                                <span class="food">芋 焼酎</span>
+                                <span class="money">【ロック・水割り・ソーダ割り】600円</span>
+                            </li>
+                        </ul>
+                        <h3 class="drink-class">ソフトドリンク</h3>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">オレンジジュース・コーラ・烏龍茶</span>
+                                <span class="money">各 600円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-bar">
+                        <input type="checkbox" id="other" class="accordion">
+                        <label for="other">その他<span class="accordion-icon"></span></label>
+                        <ul class="menu-grid">
+                            <li>
+                                <span class="food">日替わりメニュー(ランチタイム限定)</span>
+                                <span class="money">1,000円</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </section>
+            <section id="store">
+                <div class="store">
+                    <div class="store-photo">
+                        <img src="img/store.jpg" alt="店舗写真">
+                    </div>
+                    <div class="store-content">
+                        <h2>店舗情報</h2>
+                        <h3>中国料理　花梨</h3>
+                        <dl class="store-text">
+                            <dt>営業時間</dt>
+                            <dd>AM11:30~PM2:00　PM5:00~PM9:00</dd>
+                            <dt>定休日</dt>
+                            <dd>月曜日・不定休（月2回）</dd>
+                            <dt>席数</dt>
+                            <dd>22席</dd>
+                            <dt>支払方法</dt>
+                            <dd>現金のみ</dd>
+                            <dt>駐車場</dt>
+                            <dd>専用駐車場有（4台）</dd>
+                            <dt>TEL</dt>
+                            <dd>072-250-1224</dd>
+                            <dt>住所</dt>
+                            <dd>〒591-8032<br>大阪府堺市北区中百舌鳥梅町3-34-8</dd>
+                        </dl>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.1978601348865!2d135.50025877619348!3d34.5485453913609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000dbb6dd101bc1%3A0x19fd749e08c1f85f!2z5Lit5Zu95paZ55CGIOiKseaiqA!5e0!3m2!1sja!2sjp!4v1791008807930!5m2!1sja!2sjp" width="2000" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+
+    <footer id="footer">
+        <div class="footer-logo">
+            <a href="index.html"><img id="logo" src="img/main-logo.png"></a>
+        </div>
+        <p class="copylight">&copy; karin-chuka.jp</p>
+    </footer>
+</html>
