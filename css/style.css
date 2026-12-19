@@ -6,6 +6,7 @@
 
 html {
     font-size: 100%;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -37,10 +38,6 @@ img {
 .wrapper {
     width: 100%;
     padding: 0 150px;
-}
-
-.caption {
-    margin-bottom: 50px;
 }
 
 /*header*/
@@ -177,7 +174,6 @@ body.no-scroll {
     background-size: cover;
     background-image: url(../img/main-visual.png);
     position: relative;
-    margin-top: 110px;
 }
 
 .mainvisual-inner {
@@ -211,8 +207,8 @@ body.no-scroll {
 #news {
     display: flex;
     align-items: center;
-    padding-top: 110px;
-    padding-bottom: 110px;
+    padding-top: 60px;
+    padding-bottom: 60px;
 }
 
 #news h2{
@@ -226,7 +222,7 @@ body.no-scroll {
 
 #news li {
     display: flex;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
 }
 
 .time {
@@ -281,6 +277,7 @@ body.no-scroll {
 /*menu*/
 #menu {
     padding-top: 110px;
+    padding-bottom: 110px;
 }
 
 .menu-top {
@@ -396,10 +393,6 @@ label {
 }
 
 /*store*/
-#store {
-    padding-top: 110px;
-}
-
 .store {
     display: flex;
 }
@@ -489,6 +482,14 @@ label {
     transform: translateX(-50%);
     margin: 0;
 }
+
+/*sp pc*/
+@media (min-width: 1024px) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 /*sp pad*/
 @media screen and (max-width: 1024px) {
     .wrapper {
@@ -661,6 +662,7 @@ label {
         overflow-x: hidden!important;
         overflow-y: scroll;
         -webkit-overflow-scrolling: touch;
+        scroll-padding-top: 70px;
     }
 
     body {
@@ -692,18 +694,18 @@ label {
 
     /*mainvisual*/
     #mainvisual {
-        height: 90vh;
+        height: 100vh;
     }
 
     .mainvisual-inner {
         width: 60vw;
-        height: 90vh;
+        height: 100vh;
     }
 
     .mainvisual-copy {
         font-size: 8vh;
         text-align: start;
-        margin-top: 30px;
+        margin-top: 100px;
     }
 
     .mainvisual-copy span:last-child {
@@ -713,29 +715,30 @@ label {
     /*news*/
     #news {
         display: block;
-        padding-top: 70px;
-        padding-bottom: 70px;
+        padding-top: 40px;
+        padding-bottom: 40px;
     }
 
     #news h2{
         font-size: 2rem;
-        margin: 0 0 35px 0;
+        margin: 0 0 25px 0;
     }
 
     #news li {
         font-size: 1rem;
+        margin-bottom: 20px;
     }
 
     /*about*/
     #about {
         height: auto;
-        padding-top: 70px;
-        padding-bottom: 70px;
+        padding-top: 25px;
+        padding-bottom: 25px;
     }
 
     .about-text {
         writing-mode: horizontal-tb;
-        padding: 0 0 20px 30px;
+        padding: 0 0 0 30px;
         margin: 1.5rem 0;
     }
 
@@ -746,18 +749,17 @@ label {
 
     .about-text h2 {
         margin: 0 0 2rem 0;
-        line-height: 1.2;
+        line-height: 1.35;
     }
 
     .about-text p {
         font-size: 1.25rem;
-        margin: 0 0 2rem 0;
+        margin: 0 0 2.25rem 0;
         line-height: 2;
     }
 
     .about-text p:last-child {
         margin: 0;
-        padding-bottom: 30px;
     }
 
     .about-photo {
@@ -772,7 +774,8 @@ label {
 
     /*menu*/
     #menu {
-        padding-top: 70px;
+        padding-top: 40px;
+        padding-bottom: 0;
     }
 
     .menu-top {
@@ -808,7 +811,7 @@ label {
 
     /*store*/
     #store {
-        padding-top: 70px;
+        padding-top: 40px;
     }
 
     .store {
