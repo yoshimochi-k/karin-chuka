@@ -831,7 +831,8 @@ label {
 
     .store-content {
         width: 100%;
-        margin: 0 0 30px 30px;
+        margin-bottom: 30px;
+        padding: 0 30px;
     }
 
     .store-content h2 {
