@@ -651,6 +651,10 @@ label {
     #footer {
         height: 20vh;
     }
+
+    .footer-logo img {
+        width: 30vw;
+    }
     
 }
 
@@ -831,6 +835,7 @@ label {
 
     .store-content {
         width: 100%;
+        margin: 0;
         margin-bottom: 30px;
         padding: 0 30px;
     }
@@ -861,5 +866,9 @@ label {
     #footer {
         height: 20vh;
     }
-    
+
+    .footer-logo img {
+        width: 40vw;
+    }
+
 }
