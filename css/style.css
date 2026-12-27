@@ -73,7 +73,7 @@ img {
     margin-left: 0;
 }
 
-#logo {
+.logo {
     width: 300px;
 }
 
@@ -375,7 +375,7 @@ label {
 }
 
 .accordion:checked ~ .menu-grid li {
-    max-height: 30px;
+    max-height: 100px;
     opacity: 1;
     border-bottom: 1px solid #343333;
     margin-bottom: 10px;
@@ -501,7 +501,7 @@ label {
         height: 70px;
     }
 
-    #logo {
+    .logo {
         width: 200px;
     }
 
@@ -658,7 +658,6 @@ label {
 /*sp phone*/
 @media screen and (max-width: 767px) {
     html {
-        font-size: 72.5%;
         overflow-x: hidden!important;
         overflow-y: scroll;
         -webkit-overflow-scrolling: touch;
@@ -732,8 +731,7 @@ label {
     /*about*/
     #about {
         height: auto;
-        padding-top: 10px;
-        padding-bottom: 25px;
+        padding: 10px 30px 25px 30px;
     }
 
     .about-text {
@@ -743,17 +741,19 @@ label {
     }
 
     .about-text h1 {
+        font-size: 3rem;
         margin: 0 0 2rem 0;
         padding-top: 2rem;
     }
 
     .about-text h2 {
+        font-size: 1.8rem;
         margin: 0 0 2rem 0;
         line-height: 1.35;
     }
 
     .about-text p {
-        font-size: 1.25rem;
+        font-size: 1.15rem;
         margin: 0 0 2.25rem 0;
         line-height: 2;
     }
@@ -807,6 +807,17 @@ label {
     .menu-grid li {
         width: 100%;
         font-size: 1rem;
+        flex-wrap: wrap;
+        column-gap: 10px;
+    }
+
+    .menu-grid .food {
+        flex: 1 1 8em;
+    }
+
+    .menu-grid .money {
+        white-space: nowrap;
+        margin-left: auto;
     }
 
     /*store*/
