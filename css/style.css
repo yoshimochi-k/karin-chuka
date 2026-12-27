@@ -705,7 +705,7 @@ label {
     .mainvisual-copy {
         font-size: 8vh;
         text-align: start;
-        margin-top: 100px;
+        margin-top: 60px;
     }
 
     .mainvisual-copy span:last-child {
@@ -732,7 +732,7 @@ label {
     /*about*/
     #about {
         height: auto;
-        padding-top: 25px;
+        padding-top: 10px;
         padding-bottom: 25px;
     }
 
