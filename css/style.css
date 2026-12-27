@@ -658,7 +658,7 @@ label {
 /*sp phone*/
 @media screen and (max-width: 767px) {
     html {
-        font-size: 67.5%;
+        font-size: 72.5%;
         overflow-x: hidden!important;
         overflow-y: scroll;
         -webkit-overflow-scrolling: touch;
