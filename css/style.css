@@ -19,7 +19,6 @@ body {
     background-color: #FFEBD9;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 ul {
@@ -119,17 +118,14 @@ img {
   justify-content: center;
   align-items: center;
   height: 100%;
-  list-style: none;
 }
 
 .menu-links a {
   font-size: 2rem;
   color: inherit;
-  text-decoration: none;
 }
 
 .menu-links li {
-  list-style: none;
   margin: 20px 0;
 }
 /*animation*/
@@ -318,17 +314,12 @@ label {
     margin-bottom: 20px;
     font-size: 1.5rem;
     font-weight: 600;
-    position: relative;
     cursor: pointer;
 }
 
 .accordion-icon::before {
     content: '+';
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 1.5rem;
+     margin-left: 10px;
 }
 
 .accordion:checked + label .accordion-icon::before {
@@ -415,7 +406,6 @@ label {
 }
 
 .store-photo img {
-    width: 100%;
     height: 600px;
     object-fit: cover;
 }
@@ -492,6 +482,14 @@ label {
 
 /*sp pad*/
 @media screen and (max-width: 1024px) {
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    body {
+        font-size: 1rem;
+    }
+
     .wrapper {
         padding: 0 30px;
     }
@@ -545,10 +543,6 @@ label {
         margin: 0 0 35px 0;
     }
 
-    #news li {
-        font-size: 1rem;
-    }
-
     /*about*/
     #about {
         height: auto;
@@ -581,16 +575,6 @@ label {
         padding-bottom: 30px;
     }
 
-    .about-photo {
-        margin: 10px;
-        text-align: right;
-    }
-
-    .about-photo img {
-        width: 70vw;
-        padding-bottom: 30px;
-    }
-
     /*menu*/
     .menu-top {
         display: inline;
@@ -598,10 +582,6 @@ label {
 
     .menu-explain h1 {
         font-size: 2rem;
-    }
-
-    .menu-explain {
-        font-size: 1rem;
     }
 
     .menu-illust {
@@ -620,7 +600,6 @@ label {
 
     .menu-grid li {
         width: 100%;
-        font-size: 1rem;
     }
 
     /*store*/
@@ -630,7 +609,8 @@ label {
 
     .store-content {
         width: 100%;
-        margin: 0 0 30px 30px;
+        margin: 0 0 30px 0;
+        padding: 0 30px;
     }
 
     .store-photo {
@@ -641,10 +621,6 @@ label {
     .store-photo img {
         max-width: 100%;
         height: auto;
-    }
-
-    .store-text {
-        font-size: 1rem;
     }
 
     /*footer*/
@@ -661,38 +637,8 @@ label {
 
 /*sp phone*/
 @media screen and (max-width: 767px) {
-    html {
-        overflow-x: hidden!important;
-        overflow-y: scroll;
-        -webkit-overflow-scrolling: touch;
-        scroll-padding-top: 70px;
-    }
-
     body {
-        font-size: 1.6rem; /*16px*/
-        overflow-x: hidden!important;
-        overflow-y: scroll;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .wrapper {
-        padding: 0 30px;
-    }
-
-    /*header*/
-    #header {
-        height: 70px;
-    }
-
-    .global-nav {
-        display: none;
-    }
-    #hamburger-nav {
-        display: flex;
-    }
-
-    .menu-links li {
-        padding-bottom: 50px;
+        overflow-x: hidden;
     }
 
     /*mainvisual*/
@@ -711,10 +657,6 @@ label {
         margin-top: 60px;
     }
 
-    .mainvisual-copy span:last-child {
-        margin: 75px 0 0 0;
-    }
-
     /*news*/
     #news {
         display: block;
@@ -728,7 +670,6 @@ label {
     }
 
     #news li {
-        font-size: 1rem;
         margin-bottom: 20px;
     }
 
@@ -762,55 +703,14 @@ label {
         line-height: 2;
     }
 
-    .about-text p:last-child {
-        margin: 0;
-    }
-
-    .about-photo {
-        margin: 10px;
-        text-align: right;
-    }
-
-    .about-photo img {
-        width: 70vw;
-        padding-bottom: 30px;
-    }
-
     /*menu*/
     #menu {
         padding-top: 40px;
         padding-bottom: 0;
     }
 
-    .menu-top {
-        display: inline;
-    }
-
-    .menu-explain h1 {
-        font-size: 2rem;
-    }
-
-    .menu-explain {
-        font-size: 1rem;
-    }
-
-    .menu-illust {
-        margin: 30px 0;
-        text-align: center;
-        width: auto;
-    }
-
-    .menu-illust img {
-        min-width: 100px;
-    }
-
-    .menu-bar {
-        margin-bottom: 5px;
-    }
-
     .menu-grid li {
         width: 100%;
-        font-size: 1rem;
         flex-wrap: wrap;
         column-gap: 10px;
     }
@@ -829,17 +729,6 @@ label {
         padding-top: 40px;
     }
 
-    .store {
-        flex-direction: column-reverse;
-    }
-
-    .store-content {
-        width: 100%;
-        margin: 0;
-        margin-bottom: 30px;
-        padding: 0 30px;
-    }
-
     .store-content h2 {
         font-size: 2rem;
         margin-bottom: 5px;
@@ -849,24 +738,20 @@ label {
         margin-bottom: 15px;
     }
 
-    .store-photo {
+    .store-text {
+        display: block;
+    }
+
+    .store-text dt {
         width: 100%;
     }
 
-    .store-photo img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .store-text {
-        font-size: 1rem;
+    .store-text dd {
+        width: 100%;
+        margin: 0 0 10px 0;
     }
 
     /*footer*/
-    #footer {
-        height: 20vh;
-    }
-
     .footer-logo img {
         width: 40vw;
     }
